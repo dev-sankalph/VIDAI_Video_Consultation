@@ -7,7 +7,12 @@ import { FaMicrophoneAlt, FaMicrophoneAltSlash } from "react-icons/fa";
 import { HiMiniSpeakerWave, HiMiniSpeakerXMark } from "react-icons/hi2";
 import { useNavigate } from 'react-router-dom';
 import { MdOutlineIosShare } from "react-icons/md";
-
+import addUser from '../images/user-cirlce-add.png'
+import video from '../images/video-icon.png';
+import videoSlash from '../images/video-slash-icon.png';
+import microphone from '../images/microphone-icon.png';
+import microphoneSlash from '../images/microphone-slash-icon.png';
+import call from '../images/call.png';
 const CallOptions = ({ videoOn, setVideoOn, toggleVideo, toggleAudio, endCall, role, toggleScreenShare, isScreenSharing }) => {
     const [micOn, setMicOn] = useState(true);
     // const [videoOn, setVideoOn] = useState(true);
@@ -31,30 +36,30 @@ const CallOptions = ({ videoOn, setVideoOn, toggleVideo, toggleAudio, endCall, r
         <div className='optcontainer'>
             <div className='icon'>
                 <div className='img'>
-                    <IoPersonAdd></IoPersonAdd>
+                    <img src={addUser}></img>
                 </div>
             </div>
             <div className={`icon ${!videoOn ? "active-toggle" : ""}`}
                 onClick={videoToggle}>
                 <div className='img'>
-                    {videoOn ? <FaVideo /> : <FaVideoSlash />}
+                    {videoOn ? <img src={video}></img> : <img src={videoSlash}></img>}
                 </div>
             </div>
             <div className='icon' style={{ background: 'red' }} onClick={endVideo}>
                 <div className='img'>
-                    <MdCallEnd style={{ color: 'white', }}></MdCallEnd>
+                    <img src={call}></img>
                 </div>
             </div>
             <div className={`icon ${!micOn ? "active-toggle" : ""}`}
                 onClick={audioToggle}>
                 <div className='img'>
-                    {micOn ? <FaMicrophoneAlt /> : <FaMicrophoneAltSlash />}
+                    {micOn ? <img src={microphone}></img> : <img src={microphoneSlash}></img>}
                 </div>
             </div>
             <div className={`icon ${isScreenSharing ? "active-toggle" : ""}`}
                 onClick={toggleScreenShare}>
                 <div className='img'>
-                    <MdOutlineIosShare size={20} color={isScreenSharing ? 'red' : 'black'} />
+                    <MdOutlineIosShare size={20} color={isScreenSharing ? 'red' : 'gray'} />
                 </div>
             </div>
         </div>

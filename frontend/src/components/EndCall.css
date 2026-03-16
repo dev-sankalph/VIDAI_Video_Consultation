@@ -30,9 +30,12 @@
     justify-content: center;
     align-items: center;
     cursor: pointer;
-    top: 175px;
+    /* top: 175px;
     left: 1000px;
-    position: absolute;
+    position: absolute; */
+    position: relative;
+    left: 93%;
+    top: 1vh;
 }
 
 .end-info {

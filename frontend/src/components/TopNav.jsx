@@ -2,6 +2,8 @@ import React from "react";
 import './minScreen.css'
 import { TbArrowsDiagonalMinimize2 } from "react-icons/tb";
 import { FiMaximize2 } from "react-icons/fi";
+import minimise from '../images/minimize.png'
+import maximise from '../images/maximize.png'
 
 const TopNav = ({ isMini, setIsMini }) => {
   return (
@@ -14,17 +16,16 @@ const TopNav = ({ isMini, setIsMini }) => {
       {/* Minimize / Maximize button — RIGHT corner (flex space-between in max-navbar CSS) */}
       <div
         style={{
-          border: '1px solid #ccc',
+         
           width: '26px', height: '24px',
           display: 'flex', justifyContent: 'center', alignItems: 'center',
           borderRadius: '6px', cursor: 'pointer',
-          background: '#f8fafc', color: '#555',
           flexShrink: 0,
         }}
         onClick={() => setIsMini(!isMini)}
         title={isMini ? "Expand" : "Minimize"}
       >
-        {isMini ? <FiMaximize2 size={13} /> : <TbArrowsDiagonalMinimize2 size={13} />}
+        {isMini ? <img src={maximise}/> : <img src={minimise}/>}
       </div>
     </div>
   );

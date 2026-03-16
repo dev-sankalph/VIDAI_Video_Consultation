@@ -35,6 +35,8 @@
     align-items: center;
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
+    backdrop-filter: blur(10px);
+    
 }
 
 .icon:hover {
@@ -51,6 +53,7 @@
 }
 
 .active-toggle {
-
-    color: red;
+    background: linear-gradient(0deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)),
+    linear-gradient(0deg, rgba(215, 59, 59, 0.5), rgba(215, 59, 59, 0.5));
+    
 }

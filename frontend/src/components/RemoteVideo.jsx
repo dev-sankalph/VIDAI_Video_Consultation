@@ -3,6 +3,8 @@ import './RemoteVideo.css';
 import CallOptions from './CallOptions';
 import LocalVideo  from './LocalVideo';
 import { FaMicrophoneAlt, FaMicrophoneAltSlash } from 'react-icons/fa';
+import microphone from '../images/microphone-icon.png';
+import microphoneSlash from '../images/microphone-slash-icon.png'
 
 /*
   PROP CONTRACT
@@ -163,8 +165,8 @@ const RemoteVideo = ({
           🎤 = mic on  |  🔇 = mic muted                                   */}
       <div className={`loc-mic ${isMini ? 'mini-loc-mic' : ''}`}>
         {remoteMuted
-          ? <FaMicrophoneAltSlash color="red" />
-          : <FaMicrophoneAlt />
+          ? <img src={microphoneSlash} color='red'></img>
+          : <img src={microphone}></img>
         }
       </div>
 

@@ -5,7 +5,10 @@ import { MdSpeakerNotes } from "react-icons/md";
 import { MdPerson } from "react-icons/md";
 import { AiFillExclamationCircle } from "react-icons/ai";
 import { BsSendFill } from "react-icons/bs";
-
+import chat from '../images/chat-send.png'
+import transc from '../images/transc-icon.png';
+import profile from '../images/profile.png';
+import info from '../images/info-circle.png';
 const ChatSidebar = ({ activeSidebar, setActiveSidebar, messages, onSendMessage, myName }) => {
     const [inputValue, setInputValue] = useState("");
     const bottomRef = useRef(null);
@@ -31,13 +34,13 @@ const ChatSidebar = ({ activeSidebar, setActiveSidebar, messages, onSendMessage,
                     <span className='chat'>Chat</span>
                 </div>
                 <div className='nselected' onClick={() => setActiveSidebar(activeSidebar === "notes" ? null : "notes")}>
-                    <MdSpeakerNotes />
+                    <img src={transc} width='50%' height='50%'></img>
                 </div>
                 <div className='nselected' onClick={() => setActiveSidebar(activeSidebar === "person" ? null : "person")}>
-                    <MdPerson />
+                  <img src={profile} width='50%' height='50%'></img>
                 </div>
                 <div className='nselected' onClick={() => setActiveSidebar(activeSidebar === "alert" ? null : "alert")}>
-                    <AiFillExclamationCircle />
+                  <img src={info} width='50%' height='50%'></img>
                 </div>
             </div>
 
@@ -75,7 +78,7 @@ const ChatSidebar = ({ activeSidebar, setActiveSidebar, messages, onSendMessage,
                         onKeyPress={(e) => e.key === 'Enter' && handleSend()}
                     />
                     <div className='send' onClick={handleSend}>
-                        <BsSendFill />
+                        <img src={chat}></img>
                     </div>
                 </div>
             </div>

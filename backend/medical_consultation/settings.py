@@ -17,7 +17,7 @@ SECRET_KEY = os.getenv("SECRET_KEY", "django-insecure-your-secret-key-here")
 DEBUG = True
 
 
-ALLOWED_HOSTS = ['192.168.0.104','192.168.10.191', '127.0.0.1', 'localhost']
+ALLOWED_HOSTS = ['192.168.0.104','192.168.10.191', '127.0.0.1', 'localhost','192.168.10.155']
 INSTALLED_APPS = [
     "daphne",
     "django.contrib.admin",
@@ -75,7 +75,7 @@ if DATABASE_TYPE == "postgres":
             "ENGINE"  : "django.db.backends.postgresql",
             "NAME"    : os.getenv("DB_NAME", "medical_consultation_db"),
             "USER"    : os.getenv("DB_USER", "postgres"),
-            "PASSWORD": os.getenv("DB_PASSWORD", "Mit@1724"),
+            "PASSWORD": os.getenv("DB_PASSWORD", "Sankalp@5281"),
             "HOST"    : os.getenv("DB_HOST", "127.0.0.1"),
             "PORT"    : os.getenv("DB_PORT", "5432"),
         }
@@ -138,7 +138,9 @@ CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",
     "http://127.0.0.1:3000",
     "http://192.168.0.104:3000",
-    "http://192.168.10.191:8000"
+    "http://192.168.10.191:8000",
+    "http://192.168.10.155:8000"
+
 ]
 
 API = "localhost:3000"

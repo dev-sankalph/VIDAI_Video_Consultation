@@ -9,13 +9,13 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from "react-router-dom";
 
-import Login from "./components/Login";
-import AdminHome from "./components/AdminHome";
-import DoctorHome from "./components/DoctorHome";
-import PatientHome from "./components/PatientHome";
-import SalesHome from "./components/SalesHome";
-import MeetingRoom from "./components/MeetingRoom";
-import SubmitFeedback from "./components_friend/SubmitFeedback";
+import Login from "./pages/Login";
+import AdminHome from "./pages/AdminHome";
+import DoctorHome from "./pages/DoctorHome";
+import PatientHome from "./pages/PatientHome";
+import SalesHome from "./pages/SalesHome";
+import MeetingRoom from "./pages/MeetingRoom";
+import SubmitFeedback from "./components/SubmitFeedback";
 
 // ── Helper: map role → home path ─────────────────────────────────────────────
 function roleHomePath(role) {

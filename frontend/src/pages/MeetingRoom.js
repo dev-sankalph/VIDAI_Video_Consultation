@@ -4,14 +4,14 @@ import Draggable from "react-draggable";
 import { API_URL as API, WS_URL as WS } from "../config";
 import "./MeetingRoom.css";
 
-import TopNav       from "../components_friend/TopNav";
-import RemoteVideo  from "../components_friend/RemoteVideo";
-import RightSideBar from "../components_friend/RightSideBar";
-import ChatSidebar  from "../components_friend/ChatSidebar";
-import TransSideBar from "../components_friend/TransSideBar";
-import InfoSideBar  from "../components_friend/InfoSideBar";
-import ApptDetails  from "../components_friend/ApptDetails";
-import EndCall      from "../components_friend/EndCall";
+import TopNav       from "../components/TopNav";
+import RemoteVideo  from "../components/RemoteVideo";
+import RightSideBar from "../components/RightSideBar";
+import ChatSidebar  from "../components/ChatSidebar";
+import TransSideBar from "../components/TransSideBar";
+import InfoSideBar  from "../components/InfoSideBar";
+import ApptDetails  from "../components/ApptDetails";
+import EndCall      from "../components/EndCall";
 
 const COMMIT_DELAY = 250;
 const SELF_PREFIX  = 0x01;
@@ -521,7 +521,7 @@ export default function MeetingRoom() {
     <div style={{width:'100vw',height:'100vh',display:'flex',justifyContent:'center',alignItems:'center'}}>
 
    
-    <div style={{ display: "flex", flexDirection: "column", height: "90vh" ,width:'80vw', background: "#f8f9fa",borderRadius:'24px',boxShadow:'0 8px 24px rgba(0, 0, 0, 0.08)' }}>
+    <div style={{ display: "flex", flexDirection: "column", height: "90vh" ,width:'80vw',borderRadius:'24px',boxShadow: isMini ? 'none' : '0 8px 24px rgba(0, 0, 0, 0.08)'}}>
       {!isMini && <TopNav isMini={isMini} setIsMini={setIsMini} roomId={roomId} />}
 
       <div style={{ display: "flex", flex: 1, overflow: "hidden", position: "relative" }}>
@@ -571,7 +571,7 @@ export default function MeetingRoom() {
         )}
 
         {rightPanel && !isMini && (
-          <div style={{ width: "315px", flexShrink: 0, display: "flex", flexDirection: "column", overflow: "hidden",borderRadius:'24px' }}>
+          <div style={{ width: '26%', flexShrink: 0, display: "flex", flexDirection: "column", overflow: "hidden",borderRadius:'24px' }}>
             {rightPanel === "chat"   && <ChatSidebar  activeSidebar={rightPanel} setActiveSidebar={setRightPanel} messages={chatMessages} onSendMessage={sendChat} myName={myName} />}
             {rightPanel === "notes"  && <TransSideBar activeSidebar={rightPanel} setActiveSidebar={setRightPanel} notes={formatTranscriptForUI(transcript)} />}
             {rightPanel === "person" && <InfoSideBar  activeSidebar={rightPanel} setActiveSidebar={setRightPanel} patientData={meetingData?.patient} />}

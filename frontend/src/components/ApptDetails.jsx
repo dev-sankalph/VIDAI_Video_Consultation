@@ -4,6 +4,9 @@ import { IoIosChatboxes } from "react-icons/io";
 import { MdSpeakerNotes } from "react-icons/md";
 import { MdPerson } from "react-icons/md";
 import { AiFillExclamationCircle } from "react-icons/ai";
+import transc from '../images/transc-icon.png';
+import profile from '../images/profile.png';
+import chat from '../images/chat-icon.png';
 
 const ApptDetails = ({ activeSidebar, setActiveSidebar, apptData }) => {
     const formatTime = (iso) => {
@@ -20,13 +23,13 @@ const ApptDetails = ({ activeSidebar, setActiveSidebar, apptData }) => {
             {/* ── Tab Nav ── */}
             <div className='sidebar-nav'>
                 <div className='nselected' onClick={() => setActiveSidebar(activeSidebar === "chat" ? null : "chat")}>
-                    <IoIosChatboxes />
+                    <img src={chat} width='50%' height='50%'></img>
                 </div>
                 <div className='nselected' onClick={() => setActiveSidebar(activeSidebar === "notes" ? null : "notes")}>
-                    <MdSpeakerNotes />
+                    <img src={transc} width='50%' height='50%'></img>
                 </div>
                 <div className='nselected' onClick={() => setActiveSidebar(activeSidebar === "person" ? null : "person")}>
-                    <MdPerson />
+                    <img src={profile} width='50%' height='50%'></img>
                 </div>
                 <div className='selected' onClick={() => setActiveSidebar(activeSidebar === "alert" ? null : "alert")}>
                     <AiFillExclamationCircle />

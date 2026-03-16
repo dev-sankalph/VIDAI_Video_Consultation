@@ -24,12 +24,12 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 15px;
+    gap: 5%;
     padding: 10px 12px;
     border-bottom: 1px solid #F0F1F2;
-    background: #ffffff;
-    flex-shrink: 0;
-    flex-wrap: wrap;
+    background: #FAFAFA;
+
+   
 }
 
 /* Active (selected) tab — pill with icon + label */
@@ -37,10 +37,9 @@
     display: flex;
     align-items: center;
     gap: 6px;
-    padding: 6px 14px;
-    border-radius: 20px;
+    padding: 4% 5%;
+    border-radius: 12px;
     background: #ffffff;
-    border: 1.5px solid #E17E61;
     color: #E17E61;
     font-family: 'Montserrat', sans-serif;
     font-weight: 650;

@@ -5,6 +5,9 @@ import { MdSpeakerNotes } from "react-icons/md";
 import { MdPerson } from "react-icons/md";
 import { AiFillExclamationCircle } from "react-icons/ai";
 import { FiExternalLink } from "react-icons/fi";
+import transc from '../images/transc-icon.png';
+import chat from '../images/chat-icon.png';
+import info from '../images/info-circle.png';
 
 const InfoSideBar = ({ activeSidebar, setActiveSidebar, patientData }) => {
     return (
@@ -12,17 +15,17 @@ const InfoSideBar = ({ activeSidebar, setActiveSidebar, patientData }) => {
             {/* ── Tab Nav ── */}
             <div className='sidebar-nav'>
                 <div className='nselected' onClick={() => setActiveSidebar(activeSidebar === "chat" ? null : "chat")}>
-                    <IoIosChatboxes />
+                    <img src={chat} width='50%' height='50%'></img>
                 </div>
                 <div className='nselected' onClick={() => setActiveSidebar(activeSidebar === "notes" ? null : "notes")}>
-                    <MdSpeakerNotes />
+                    <img src={transc} width='50%' height='50%'></img>
                 </div>
                 <div className='selected' onClick={() => setActiveSidebar(activeSidebar === "person" ? null : "person")}>
                     <MdPerson />
                     <span className='chat'>Information</span>
                 </div>
                 <div className='nselected' onClick={() => setActiveSidebar(activeSidebar === "alert" ? null : "alert")}>
-                    <AiFillExclamationCircle />
+                    <img src={info} width='50%' height='50%'></img>
                 </div>
             </div>
 

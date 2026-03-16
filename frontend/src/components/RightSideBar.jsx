@@ -3,6 +3,10 @@ import { IoIosChatboxes } from "react-icons/io";
 import { MdSpeakerNotes } from "react-icons/md";
 import { MdPerson } from "react-icons/md";
 import { AiFillExclamationCircle } from "react-icons/ai";
+import chat from '../images/chat-icon.png'; 
+import trans from '../images/transc-icon.png';
+import profile from '../images/profile.png';
+import info from '../images/info-circle.png';
 import './RightSideBar.css';
 const RightSideBar = ({ activeSidebar, setActiveSidebar ,unreadChat}) => {
     const [selected, setSelected] = useState(null);
@@ -15,7 +19,7 @@ const RightSideBar = ({ activeSidebar, setActiveSidebar ,unreadChat}) => {
             style={{position:'relative'}}
             onClick={() => setActiveSidebar(activeSidebar === "chat" ? null : "chat")}
           >
-            <IoIosChatboxes />
+            <img src={chat} width='40%' height='40%'></img>
             {unreadChat && (
               <span style={{
                 position: 'absolute',
@@ -35,21 +39,21 @@ const RightSideBar = ({ activeSidebar, setActiveSidebar ,unreadChat}) => {
             className={`rightsidebar-frame ${selected === "notes" ? "active" : ""}`}
             onClick={() => setActiveSidebar(activeSidebar === "notes" ? null : "notes")}
           >
-            <MdSpeakerNotes />
+             <img src={trans} width='40%' height='40%'></img>
           </div>
   
           <div
             className={`rightsidebar-frame ${selected === "person" ? "active" : ""}`}
             onClick={() => setActiveSidebar(activeSidebar === "person" ? null : "person")}
           >
-            <MdPerson />
+            <img src={profile} width='40%' height='40%'></img>
           </div>
   
           <div
             className={`rightsidebar-frame ${selected === "alert" ? "active" : ""}`}
             onClick={() => setActiveSidebar(activeSidebar === "alert" ? null : "alert")}
           >
-            <AiFillExclamationCircle />
+            <img src={info} width='40%' height='40%'></img>
           </div>
         </div>
       </div>

@@ -15,3 +15,4 @@ frontend/.cache/
 node_modules/
 dist/
 build/
+frontend/src/config.js
